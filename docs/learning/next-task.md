@@ -4,24 +4,22 @@
 
 ## 当前模块
 
-P0-2 变量与基本数据类型
+P0-3 控制流：条件与循环
 
 ## 课程内容
 
-打开并按此讲解：`docs/learning/lessons/phase0/P0-2-basics.md`
+打开并按此讲解：`docs/learning/lessons/phase0/P0-3-control-flow.md`
 
 ## 你的动作
 
-1. 新建文件：`python/p0/basics.py`
-2. 在文件里定义 4 个变量（int、float、str、bool），并分别打印。
-3. 使用 `type()` 打印其中 2 个变量的类型。
-4. 增加输入输出练习：
-	- 用 `input()` 获取名字和城市
-	- 用 f-string 输出「你好，X，欢迎来自 Y」
-5. 运行：`python3 python/p0/basics.py`
+1. 新建文件：`python/p0/control_flow.py`
+2. 写一个 if/elif/else：输入一个数字，判断是正数、负数还是 0。
+3. 用 for 循环打印 1 到 10。
+4. 用 while 计算 1+2+...+100 并打印总和。
+5. 运行：`python3 python/p0/control_flow.py`
 
 ## 完成标准
 
-- `python/p0/basics.py` 存在并能运行。
+- `python/p0/control_flow.py` 存在并能运行。
 - 教学模型已更新 `feedback/` 和 `progress.md`。
-- 本文件「当前模块」已刷新为 P0-3。
+- 本文件「当前模块」已刷新为 P0-4。

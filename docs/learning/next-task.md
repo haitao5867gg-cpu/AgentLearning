@@ -1,15 +1,24 @@
 # Next Task
 
-This file is the single source of truth for your next session start.
+本文件是每次学习的唯一入口。教学模型请从这里开始。
 
-## Next action
+## 当前模块
 
-1. Read `docs/learning/roadmap.md` module 01 objective.
-2. Write one short example of an agent task lifecycle in your own words.
-3. Add the result to a new log file under `docs/learning/logs/`.
+P0-1 环境搭建与第一个程序
 
-## Definition of done
+## 课程内容
 
-- One concrete artifact is committed.
-- `docs/learning/progress.md` is updated.
-- Next step in this file is refreshed.
+打开并按此讲解：`docs/learning/lessons/phase0/P0-1-setup.md`
+
+## 你的动作
+
+1. 运行 `python3 --version` 确认 Python 可用。
+2. 创建练习目录：`mkdir -p python/p0`
+3. 写 `python/p0/hello.py`，打印你的名字和今天的目标。
+4. 运行：`python3 python/p0/hello.py`
+
+## 完成标准
+
+- `python/p0/hello.py` 存在并能运行。
+- 教学模型已更新 `feedback/` 和 `progress.md`。
+- 本文件「当前模块」已刷新为 P0-2。

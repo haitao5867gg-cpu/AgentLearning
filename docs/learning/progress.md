@@ -8,18 +8,22 @@
 
 ## Current Position
 
-- Current module: 01. Agent basics
+- Current phase: Phase 0 - Python Foundations
+- Current module: P0-1 Setup
+- Python level: zero basis
 - Completed topics:
   - Repo setup and first clone
   - Pull/push workflow
+  - Confirmed learning workflow (task-driven + Git sync)
 - In progress:
-  - Multi-device learning workflow standardization
+  - Python environment setup
 - Blockers:
   - None
 
 ## Confidence (1-5)
 
-- Concepts: 2
+- Python: 1
+- Concepts: 1
 - Hands-on operations: 3
 
 ## Quick Resume

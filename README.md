@@ -6,6 +6,30 @@ This repository is organized for multi-device learning with Git sync.
 
 Use one simple workflow so any device can continue from the exact same point.
 
+## 新设备一键配置 (New Device Setup)
+
+在一台新设备上第一次使用时，按顺序执行：
+
+```bash
+# 1. 配置 Git 身份（所有设备用同一个，保证提交作者统一）
+git config --global user.name "haitao5867gg-cpu"
+git config --global user.email "haitao5867gg-cpu@users.noreply.github.com"
+
+# 2. 克隆仓库
+git clone https://github.com/haitao5867gg-cpu/AgentLearning.git
+cd AgentLearning
+
+# 3. 开始学习（拉最新 + 提示从哪继续）
+bash scripts/start-learning.sh
+```
+
+之后每次在这台设备继续学习，只需：
+
+```bash
+cd AgentLearning
+git pull --rebase origin main   # 或 bash scripts/start-learning.sh
+```
+
 ## Core Files
 
 - `docs/learning/roadmap.md`: Long-term milestones and module status.
